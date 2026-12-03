@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="400" src="../assets/pic.png" alt="torroixq profile illustration"/>
+  <img width="400" src="https://raw.githubusercontent.com/catoo-hub/.github/main/assets/pic.png" alt="torroixq profile illustration"/>
   <br/>
 
   <a href="https://git.io/typing-svg">
@@ -23,10 +23,10 @@
 
   <br/><br/>
 
-  <a href="../README-RU.md">
+  <a href="https://github.com/catoo-hub/.github/blob/main/README-RU.md">
     <img src="https://img.shields.io/badge/README-RU-eba0ac?labelColor=1C2325&style=for-the-badge" alt="Russian README"/>
   </a>
-  <a href="../README.md">
+  <a href="https://github.com/catoo-hub/.github/blob/main/README.md">
     <img src="https://img.shields.io/badge/README-ENG-fab387?labelColor=1C2325&style=for-the-badge" alt="English README"/>
   </a>
 </div>
