@@ -96,7 +96,7 @@ My work includes interface design in Figma, frontend development, and coordinati
 
 I run a multi-region VPN service with **10+ servers across Europe, Asia, and North America**. My work covers Linux infrastructure, Docker deployments, reverse proxies, automated monitoring, and network troubleshooting, with attention to scaling and service reliability.
 
-Public work includes a [proxy distribution bot](https://github.com/catoo-hub/kitsura-proxies) and a [desktop client based on Clash Verge Rev](https://github.com/catoo-hub/kitsura-vpn).
+Public work includes a [proxy distribution bot](https://github.com/catoo-hub/kitsura-proxies) and [Kitsura Connect](https://github.com/catoo-hub/kitsura-connect), a Windows-focused Mihomo client based on FlClash.
 
 ### Freelance Marketplace for Video Editors
 
