@@ -48,6 +48,41 @@ I like connecting **software engineering, product thinking, and UI/UX design**. 
 - 🇯🇵 I'm studying Japanese and interested in international career opportunities in Japan.
 - 💬 **Russian:** native · **English:** intermediate · **Japanese:** beginner, currently studying.
 
+## 🚀 What I'm Working On
+
+### AEPSTORE — Digital Marketplace
+
+**Founder & Full-Stack Developer · 2023–Present · Under active development**
+
+An independent digital marketplace bringing together product design, frontend engineering, backend architecture, and payment functionality.
+
+As the founder, I lead product design and architecture, with my engineering work focused mainly on the backend. A significant part of the implementation is AI-assisted, and a colleague also contributed to the frontend. The backend uses **NestJS microservices**, **PostgreSQL, Prisma, GraphQL, gRPC, and Protocol Buffers**. Payment integrations and an internal balance system are under development; the marketplace has not publicly launched.
+
+### Kitsura — VPN Service
+
+**Founder & Independent Developer · 2024–Present · Operational service**
+
+I run a multi-region VPN service with **10+ servers across Europe, Asia, and North America**. My work covers Linux infrastructure, Docker deployments, reverse proxies, automated monitoring, and network troubleshooting, with attention to scaling and service reliability.
+
+Public work includes a [proxy distribution bot](https://github.com/catoo-hub/kitsura-proxies) and [Kitsura Connect](https://github.com/catoo-hub/kitsura-connect), a Windows-focused Mihomo client based on FlClash.
+
+### Freelance Marketplace for Video Editors
+
+**Portfolio project · In development**
+
+A project focused on connecting video editors, motion designers, and content creators with clients. The goal is to let clients post work and creators find and respond to projects.
+
+**Planned stack:** Next.js, TypeScript, PostgreSQL, and Prisma. These features and technologies describe the plan, not a completed application.
+
+## ✨ Featured Repositories
+
+| Project | What to explore |
+| --- | --- |
+| [AVFI](https://github.com/aepstore-dev/AVFI) | Windows video tools and After Effects integration; model orchestration and a shared job queue. Experimental neural rendering, with hardware limits documented. |
+| [RE:STATIC](https://github.com/catoo-hub/NEWGEN-LANDING) | Astro/TypeScript creative-team site and order workspace: interface, access rules, private files, and background processing. Payments remain in test mode. |
+| [Protocol / team-07](https://github.com/catoo-hub/team-07) | Vue/TypeScript meeting-to-task workflow with manager and employee views. Runnable browser demo; processing is simulated. |
+| [TEMP](https://github.com/catoo-hub/temp-store) | Blazor/PostgreSQL storefront with a component-based interface, cart, and order history. Payment is simulated. |
+
 ## 🛠️ Technologies & Tools
 
 ```javascript
@@ -79,32 +114,6 @@ const torroixq = {
     currentlyLearning: ["Advanced TypeScript", "Modern React and Next.js", "Japanese"]
 };
 ```
-
-## 🚀 What I'm Working On
-
-### AEPSTORE — Digital Marketplace
-
-**Founder & Full-Stack Developer · 2023–Present · Under active development**
-
-An independent digital marketplace bringing together product design, frontend engineering, backend architecture, and payment functionality.
-
-My work includes interface design in Figma, frontend development, and coordinating AI-assisted development of a **NestJS microservices backend** with **PostgreSQL, Prisma, GraphQL, gRPC, and Protocol Buffers**. The project includes work on payment integrations and an internal balance system. It is still in development and has not publicly launched.
-
-### Kitsura — VPN Service
-
-**Founder & Independent Developer · 2024–Present · Operational service**
-
-I run a multi-region VPN service with **10+ servers across Europe, Asia, and North America**. My work covers Linux infrastructure, Docker deployments, reverse proxies, automated monitoring, and network troubleshooting, with attention to scaling and service reliability.
-
-Public work includes a [proxy distribution bot](https://github.com/catoo-hub/kitsura-proxies) and [Kitsura Connect](https://github.com/catoo-hub/kitsura-connect), a Windows-focused Mihomo client based on FlClash.
-
-### Freelance Marketplace for Video Editors
-
-**Portfolio project · In development**
-
-A project focused on connecting video editors, motion designers, and content creators with clients. The goal is to let clients post work and creators find and respond to projects.
-
-**Planned stack:** Next.js, TypeScript, PostgreSQL, and Prisma. These features and technologies describe the plan, not a completed application.
 
 ## 💼 Professional Experience
 
