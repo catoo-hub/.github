@@ -96,7 +96,7 @@ const torroixq = {
 
 Развиваю VPN-сервис с **10+ серверами в Европе, Азии и Северной Америке**. Занимаюсь Linux-инфраструктурой, развёртыванием через Docker, обратными прокси, автоматизированным мониторингом и диагностикой сетевых проблем. Уделяю внимание масштабированию и надёжности сервиса.
 
-Среди открытых проектов — [бот для выдачи прокси](https://github.com/catoo-hub/kitsura-proxies) и [десктопный клиент на основе Clash Verge Rev](https://github.com/catoo-hub/kitsura-vpn).
+Среди открытых проектов — [бот для выдачи прокси](https://github.com/catoo-hub/kitsura-proxies) и [Kitsura Connect](https://github.com/catoo-hub/kitsura-connect) — клиент Mihomo на базе FlClash, ориентированный прежде всего на Windows.
 
 ### Фриланс-биржа для видеомонтажёров
 
