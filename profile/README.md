@@ -3,7 +3,7 @@
   <br/>
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Unbounded&weight=500&size=30&duration=3000&pause=1000&color=F7BBBB&width=435&lines=Greetings%2C+wanderer!;I'm+torroixq!" alt="Greetings, wanderer! I'm torroixq!"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Unbounded&weight=500&size=30&duration=3000&pause=1000&color=F7BBBB&width=435&height=70&center=true&vCenter=true&lines=Greetings%2C+wanderer!;I'm+torroixq!" alt="Greetings, wanderer! I'm torroixq!"/>
   </a>
   
   <br/><br/>
