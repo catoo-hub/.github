@@ -1,6 +1,5 @@
-
 <div align="center">
-  <img width="400" src="./assets/pic.png" alt="ME"/>
+  <img width="400" src="../assets/pic.png" alt="torroixq profile illustration"/>
 
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Unbounded&weight=500&size=30&duration=3000&pause=1000&color=F7BBBB&width=435&lines=Greetings%2C+wanderer!;I'm+torroixq!" alt="Greetings, wanderer! I'm torroixq!"/>
@@ -14,19 +13,19 @@
   <a href="https://www.youtube.com/@torroixq">
     <img src="https://img.shields.io/badge/-YouTube-f2cdcd?style=for-the-badge&logo=youtube&logoColor=FF0000" alt="YouTube"/>
   </a>
-
-  <br/>
-
-  <a href="https://mynickname.com/id1848319">
-    <img src="https://mynickname.com/img.php?nick=torroixq&sert=24&text=t8" alt="Nickname torroixq registered"/>
+  <a href="https://www.behance.net/1kurumi">
+    <img src="https://img.shields.io/badge/-Behance-cba6f7?style=for-the-badge&logo=behance&logoColor=1C2325" alt="Behance portfolio"/>
+  </a>
+  <a href="mailto:hikeru1@icloud.com">
+    <img src="https://img.shields.io/badge/-Email-fab387?style=for-the-badge&logo=icloud&logoColor=1C2325" alt="Email: hikeru1@icloud.com"/>
   </a>
 
   <br/><br/>
 
-  <a href="./README-RU.md">
+  <a href="../README-RU.md">
     <img src="https://img.shields.io/badge/README-RU-eba0ac?labelColor=1C2325&style=for-the-badge" alt="Russian README"/>
   </a>
-  <a href="./README.md">
+  <a href="../README.md">
     <img src="https://img.shields.io/badge/README-ENG-fab387?labelColor=1C2325&style=for-the-badge" alt="English README"/>
   </a>
 </div>
@@ -35,116 +34,111 @@
 
 [![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/profile?username=catoo-hub&data=followers,repositories,stars,commits&theme=dark)](https://github.com/catoo-hub)
 
-Hey there! I'm **torroixq**, 19 years old) Developer and product designer passionate about building digital experiences that combine thoughtful design with practical engineering.
+Hey there! I'm **Nikita Vakhrushev**, also known as **torroixq**. I'm 19, an early-career **Frontend / Full-Stack Developer & Product Designer**.
 
-My main interests lie in **frontend development, full-stack applications, and UI/UX design**. I enjoy taking ideas from early concepts and Figma prototypes to functional web applications.
+Web development first caught my interest about six years ago. Today I build independent products and draw on practical experience with commercial web applications — from a Figma prototype to the code and services behind it.
 
-I've worked on commercial websites, contributed to a B2B/B2C platform, and continue developing my own digital marketplace, **AEPSTORE**.
-
-I'm particularly interested in modern web technologies, scalable application architecture, creative tools, and AI-assisted development workflows.
+I like connecting **software engineering, product thinking, and UI/UX design**. My work spans frontend development, backend architecture, and running the infrastructure that keeps a service available. I also use AI-assisted development tools and describe that involvement where it matters.
 
 **A few things about me:**
-- 🎨 Passionate about UI/UX, motion design, and visual storytelling.
-- 💻 Building and maintaining independent software projects.
-- 🤖 Exploring AI-assisted development and modern engineering practices.
-- 🇯🇵 Learning Japanese and interested in opportunities in Japan.
+
+- 🎨 I enjoy UI/UX, motion design, and visual storytelling.
+- 💻 I'm interested in frontend and full-stack engineering, scalable application architecture, and creative technology.
+- 🇯🇵 I'm studying Japanese and interested in international career opportunities in Japan.
+- 💬 **Russian:** native · **English:** intermediate · **Japanese:** beginner, currently studying.
 
 ## 🛠️ Technologies & Tools
 
 ```javascript
 const torroixq = {
     role: "Frontend / Full-Stack Developer & Product Designer",
-    os: [
-        "Arch Linux",
-        "Windows 11",
-        "macOS"
-    ],
-    languages: [
-        "JavaScript",
-        "TypeScript",
-        "Python",
-        "PHP",
-        "SQL"
-    ],
+    languages: ["JavaScript", "TypeScript", "Python", "PHP", "SQL"],
     frontend: [
-        "HTML5",
-        "CSS3 / SCSS",
-        "Vue.js",
-        "Nuxt.js",
-        "React",
-        "Next.js",
-        "Pinia"
+        "HTML", "CSS / SCSS", "React", "Next.js", "Vue", "Nuxt",
+        "Astro", "Pinia", "Zustand"
     ],
     backend: [
-        "Node.js",
-        "NestJS",
-        "FastAPI",
-        "REST API",
-        "GraphQL",
-        "gRPC",
-        "Protocol Buffers",
-        "Prisma ORM"
+        "Node.js", "NestJS", "FastAPI", "REST", "GraphQL", "gRPC",
+        "Protocol Buffers", "Prisma", "Microservices"
     ],
-    databases: [
-        "PostgreSQL",
-        "MySQL",
-        "MongoDB",
-        "SQLite",
-        "Redis"
-    ],
-    tools: [
-        "Git",
-        "GitHub",
-        "Docker",
-        "Nginx",
-        "Caddy"
+    databases: ["PostgreSQL", "MySQL", "MongoDB", "SQLite", "Redis"],
+    infrastructure: [
+        "Git", "GitHub", "Docker", "Linux", "Nginx", "Caddy",
+        "Automated monitoring", "Network troubleshooting"
     ],
     design: {
         product: [
-            "Figma",
-            "UI/UX Design",
-            "Prototyping",
-            "Component Design"
+            "Figma", "UI/UX Design", "Product Design",
+            "Prototyping", "Component Design"
         ],
-        graphics: [
-            "Adobe Photoshop",
-            "Adobe Illustrator"
-        ],
-        motion: [
-            "Adobe After Effects"
-        ]
+        graphics: ["Adobe Photoshop", "Adobe Illustrator"],
+        motion: ["Adobe After Effects"]
     },
-    currentlyLearning: [
-        "Advanced TypeScript",
-        "Modern React & Next.js",
-        "Japanese"
-    ],
-    interests: [
-        "Web Development",
-        "Product Design",
-        "Open Source",
-        "Creative Technology"
-    ]
+    os: ["Arch Linux", "Windows 11", "macOS"],
+    currentlyLearning: ["Advanced TypeScript", "Modern React and Next.js", "Japanese"]
 };
 ```
 
 ## 🚀 What I'm Working On
 
-**AEPSTORE — Digital Marketplace**
+### AEPSTORE — Digital Marketplace
 
-An independent marketplace project combining product design, frontend development, and backend architecture.
+**Founder & Full-Stack Developer · 2023–Present · Under active development**
 
-My work includes designing user interfaces in Figma, exploring application architecture, and coordinating AI-assisted development with technologies such as NestJS, Prisma, and gRPC.
+An independent digital marketplace bringing together product design, frontend engineering, backend architecture, and payment functionality.
 
-**Freelance Marketplace for Video Editors**
+My work includes interface design in Figma, frontend development, and coordinating AI-assisted development of a **NestJS microservices backend** with **PostgreSQL, Prisma, GraphQL, gRPC, and Protocol Buffers**. The project includes work on payment integrations and an internal balance system. It is still in development and has not publicly launched.
 
-A new portfolio project focused on connecting video editors, motion designers, and content creators with clients.
+### Kitsura — VPN Service
 
-The goal is to build a functional web application using Next.js, TypeScript, PostgreSQL, and Prisma.
+**Founder & Independent Developer · 2024–Present · Operational service**
 
-**Currently in development.**
+I run a multi-region VPN service with **10+ servers across Europe, Asia, and North America**. My work covers Linux infrastructure, Docker deployments, reverse proxies, automated monitoring, and network troubleshooting, with attention to scaling and service reliability.
 
-## ☕ Support My Work
+Public work includes a [proxy distribution bot](https://github.com/catoo-hub/kitsura-proxies) and a [desktop client based on Clash Verge Rev](https://github.com/catoo-hub/kitsura-vpn).
+
+### Freelance Marketplace for Video Editors
+
+**Portfolio project · In development**
+
+A project focused on connecting video editors, motion designers, and content creators with clients. The goal is to let clients post work and creators find and respond to projects.
+
+**Planned stack:** Next.js, TypeScript, PostgreSQL, and Prisma. These features and technologies describe the plan, not a completed application.
+
+## 💼 Professional Experience
+
+**Itroom LLC — Full-Stack Developer · Early 2025–May 2025**
+
+Worked on full-stack web development in an office-based team.
+
+**Freelance & Collaborative Development**
+
+- Independently designed and developed a commercial Nuxt landing page, including branding, Pinia, API routes, and Telegram lead notifications.
+- Contributed to UI/UX design and frontend development for a B2B/B2C psychological services platform using Next.js, Zustand, and GraphQL.
+
+## 🎓 Education & Achievements
+
+**International East European College**
+
+Information Systems and Programming (09.02.07) · Expected graduation: **June 2027**.
+
+- 🏆 **Winner**, “AI – Industrial Breakthrough” hackathon focused on AI tools, **2026**.
+- 📜 **Participant diploma**, qualifying stage of the Web Designer competency, National Open Championship of Creative Competencies (Junior category), **2025**.
+
+## 📬 Let's connect
+
+For work and collaboration: [hikeru1@icloud.com](mailto:hikeru1@icloud.com). See my design work on [Behance](https://www.behance.net/1kurumi), or find me on [Telegram](https://t.me/torroixq) and [YouTube](https://www.youtube.com/@torroixq).
+
+## 📊 GitHub Statistics
+
+<div align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=catoo-hub&theme=tokyonight" width="48%" alt="GitHub Stats"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=catoo-hub&theme=tokyonight" width="48%" alt="Most Used Languages"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=catoo-hub&theme=tokyonight" width="97%" alt="Contribution Activity"/>
+</div>
+
+<details>
+<summary>☕ Support my work · cryptocurrency wallets</summary>
 
 If you enjoy my projects or would like to support my open-source work, you can send a donation using one of the cryptocurrency wallets below.
 
@@ -155,15 +149,12 @@ If you enjoy my projects or would like to support my open-source work, you can s
 | **GRAM** | `UQBuZXBiITcyXdaMaade8ZVBlMCB4ZXr3xWirszUUE7KC7qn` |
 | **BNB Smart Chain** | `0xcaddaf0fe660b0b178c07f5368b405f91cf4be43` |
 
-
-
-
-## 📊 GitHub Statistics
+</details>
 
 <div align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=catoo-hub&theme=tokyonight" width="48%" alt="GitHub Stats"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=catoo-hub&theme=tokyonight" width="48%" alt="Most Used Languages"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=catoo-hub&theme=tokyonight" width="97%" alt="Contribution Activity"/>
+  <a href="https://mynickname.com/id1848319">
+    <img src="https://mynickname.com/img.php?nick=torroixq&sert=24&text=t8" alt="Nickname torroixq registered"/>
+  </a>
 </div>
 
 ---
