@@ -1,5 +1,6 @@
 <div align="center">
   <img width="400" src="../assets/pic.png" alt="torroixq profile illustration"/>
+  <br/>
 
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Unbounded&weight=500&size=30&duration=3000&pause=1000&color=F7BBBB&width=435&lines=Greetings%2C+wanderer!;I'm+torroixq!" alt="Greetings, wanderer! I'm torroixq!"/>
