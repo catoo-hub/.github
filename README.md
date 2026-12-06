@@ -117,7 +117,7 @@ const torroixq = {
 
 ## 💼 Professional Experience
 
-**Itroom LLC — Full-Stack Developer · Early 2025–May 2025**
+**Itroom LLC — Full-Stack Developer · Autumn 2023–May 2025**
 
 Worked on full-stack web development in an office-based team.
 
